@@ -117,3 +117,13 @@
 2026-12-06 13:46:19.686: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-06 13:46:19.686: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-06 13:48:30.146: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 21:12:54.273: [INFO] CurrentProfilePath: C:\Kuliah\Semester 5\Pratikum Pemograman II ( B )\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 21:12:54.273: [INFO] Profiles total count: 1
+2026-12-09 21:12:54.273: [INFO] Profile: name=Profile 1 path=C:\Kuliah\Semester 5\Pratikum Pemograman II ( B )\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-06T13:46:22.671Z
+2026-12-09 21:12:54.273: [INFO] LastUsedProfileDir: C:\Kuliah\Semester 5\Pratikum Pemograman II ( B )\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 21:12:54.273: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Kuliah\Semester 5\Pratikum Pemograman II ( B )\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-06T13:46:22.671Z
+2026-12-09 21:12:54.273: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 21:12:54.273: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 21:12:54.273: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 21:12:54.273: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 21:14:32.343: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
