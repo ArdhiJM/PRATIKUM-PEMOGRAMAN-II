@@ -1,0 +1,6 @@
+# Contoh konfigurasi eksternal jika tidak memakai environment variable OS/Eclipse.
+# Salin berkas ini menjadi config/db.properties dan sesuaikan dengan server MySQL lokal.
+# JANGAN sertakan berkas config/db.properties asli yang berisi kata sandi ke repositori/arsip kumpul.
+PP2_DB_URL=jdbc:mysql://localhost:3306/inventaris_t04_243040002
+PP2_DB_USER=root
+PP2_DB_PASSWORD=
