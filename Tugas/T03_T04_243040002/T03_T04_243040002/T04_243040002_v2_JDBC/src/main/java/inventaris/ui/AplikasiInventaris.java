@@ -268,12 +268,13 @@ public class AplikasiInventaris extends JFrame {
         setKontrolAktif(false);
         lblStatus.setForeground(Color.DARK_GRAY);
         lblStatus.setText("Menyimpan data barang ke basis data...");
+        final String kataKunci = txtCari.getText();
 
         new SwingWorker<List<Barang>, Void>() {
             @Override
             protected List<Barang> doInBackground() throws Exception {
                 service.tambahBarang(barangBaru);
-                return service.cariBarang(txtCari.getText());
+                return service.cariBarang(kataKunci);
             }
 
             @Override
@@ -318,12 +319,13 @@ public class AplikasiInventaris extends JFrame {
         setKontrolAktif(false);
         lblStatus.setForeground(Color.DARK_GRAY);
         lblStatus.setText("Memperbarui data barang di basis data...");
+        final String kataKunci = txtCari.getText();
 
         new SwingWorker<List<Barang>, Void>() {
             @Override
             protected List<Barang> doInBackground() throws Exception {
                 service.ubahBarang(barangUbah);
-                return service.cariBarang(txtCari.getText());
+                return service.cariBarang(kataKunci);
             }
 
             @Override
@@ -370,12 +372,13 @@ public class AplikasiInventaris extends JFrame {
         setKontrolAktif(false);
         lblStatus.setForeground(Color.DARK_GRAY);
         lblStatus.setText("Menghapus data barang dari basis data...");
+        final String kataKunci = txtCari.getText();
 
         new SwingWorker<List<Barang>, Void>() {
             @Override
             protected List<Barang> doInBackground() throws Exception {
                 service.hapusBarang(kodeHapus);
-                return service.cariBarang(txtCari.getText());
+                return service.cariBarang(kataKunci);
             }
 
             @Override
@@ -484,6 +487,7 @@ public class AplikasiInventaris extends JFrame {
         btnBersihkan.setEnabled(aktif);
         btnCari.setEnabled(aktif);
         btnResetCari.setEnabled(aktif);
+        txtCari.setEnabled(aktif);
     }
 
     private void tampilkanPeringatan(String pesan) {

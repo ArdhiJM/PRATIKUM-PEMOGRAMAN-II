@@ -21,7 +21,7 @@ Proyek ini merupakan implementasi latihan dan eksperimen **Modul 10** mengenai p
 
 ## Spesifikasi Lingkungan Pengembangan
 
-- **Versi JDK:** Java SE 25 (`javac 25.0.3`) / kompatibel dengan JDK 17+
+- **Versi JDK:** Java SE 25 LTS / membutuhkan JDK 25
 - **Pustaka GUI:** Java Swing (`javax.swing.*`) & AWT (`java.awt.*`)
 - **IDE:** Apache NetBeans IDE 28 / Visual Studio Code
 

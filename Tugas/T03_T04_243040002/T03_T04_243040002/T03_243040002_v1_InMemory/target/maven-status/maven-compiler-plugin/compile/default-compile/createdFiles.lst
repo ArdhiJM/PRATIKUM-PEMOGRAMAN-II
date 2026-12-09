@@ -1,0 +1,5 @@
+inventaris\ui\AplikasiInventarisT03.class
+inventaris\model\Barang.class
+inventaris\ui\AplikasiInventarisT03$1.class
+inventaris\ui\BarangTableModel.class
+inventaris\repo\InMemoryBarangRepository.class

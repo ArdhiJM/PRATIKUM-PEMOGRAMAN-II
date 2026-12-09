@@ -51,7 +51,7 @@ T03_T04_243040002/
 
 | Komponen | Versi / Perangkat |
 | :--- | :--- |
-| **JDK** | Java SE 17 (OpenJDK / Eclipse Temurin 17) |
+| **JDK** | Java SE 25 LTS (OpenJDK / Eclipse Temurin 25) |
 | **IDE** | Eclipse IDE for Java Developers (dengan dukungan Maven / m2e) |
 | **Build Tool** | Apache Maven (`pom.xml`, encoding UTF-8) |
 | **Server Basis Data** | MySQL Server melalui Laragon (port default `3306`) & HeidiSQL |

@@ -11,7 +11,7 @@ Aplikasi desktop GUI berbasis **Java Swing** untuk sistem pendaftaran kegiatan. 
 ---
 
 ## 🛠️ Spesifikasi Lingkungan Pengembang (Environment)
-- **Bahasa Pemrograman:** Java (JDK 11 / JDK 17 / JDK 21 LTS)
+- **Bahasa Pemrograman:** Java (JDK 25 LTS)
 - **Pustaka GUI:** Java Swing (`javax.swing.*`) & AWT (`java.awt.*`)
 - **IDE yang Didukung:** Visual Studio Code, IntelliJ IDEA, NetBeans, atau Eclipse
 - **Sistem Operasi:** Windows / macOS / Linux

@@ -32,7 +32,7 @@ public class JdbcBarangDao implements BarangDao {
     public List<Barang> searchByKodeOrNama(String keyword) throws SQLException {
         String sql = "SELECT kode, nama, kategori, jumlah, harga "
                    + "FROM barang "
-                   + "WHERE kode LIKE ? ESCAPE '\\' OR nama LIKE ? ESCAPE '\\' "
+                   + "WHERE kode LIKE ? ESCAPE '!' OR nama LIKE ? ESCAPE '!' "
                    + "ORDER BY kode ASC";
         String pola = "%" + escapeLike(keyword) + "%";
         List<Barang> daftar = new ArrayList<>();
@@ -131,8 +131,8 @@ public class JdbcBarangDao implements BarangDao {
         if (teks == null) {
             return "";
         }
-        return teks.replace("\\", "\\\\")
-                   .replace("%", "\\%")
-                   .replace("_", "\\_");
+        return teks.replace("!", "!!")
+                   .replace("%", "!%")
+                   .replace("_", "!_");
     }
 }

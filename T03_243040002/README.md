@@ -4,7 +4,7 @@
 - **NIM / Nama:** [NIM Anda] - [Nama Anda]
 
 ## Spesifikasi Lingkungan
-- **JDK Version:** Java SE 17 / 21 LTS
+- **JDK Version:** Java SE 25 LTS
 - **GUI Framework:** Java Swing (`javax.swing.*`) & AWT (`java.awt.*`)
 - **IDE:** Apache NetBeans / Eclipse / IntelliJ IDEA
 

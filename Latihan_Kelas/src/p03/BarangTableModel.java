@@ -1,3 +1,9 @@
+package p03;
+
+import java.util.ArrayList;
+import java.util.List;
+import javax.swing.table.AbstractTableModel;
+
 public class BarangTableModel extends AbstractTableModel {
 		private final String[] kolom = { "ID", "Nama", "Stok" };
 		private List<Barang> data = new ArrayList<>();
